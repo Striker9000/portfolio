@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/portfolio/assets/styles.css" data-precedence="default"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" data-precedence="default"/><title>HYDRAAI SIP408 Progress | Tyshaun Moore</title><meta name="twitter:title" content="Portfolio | Student &amp; Professional Work"/><meta name="twitter:description" content="Portfolio showcasing SIP, Boards, projects, publications, and professional work."/><meta property="og:image" content="https://striker9000.github.io/portfolio/og.png"/><meta name="twitter:image" content="https://striker9000.github.io/portfolio/og.png"/><meta name="description" content="The full HYDRAAI SIP408 Innovation Brief, milestone table, and weekly progress timeline."/><meta property="og:title" content="HYDRAAI SIP408 Progress | Tyshaun Moore"/><meta property="og:description" content="The full HYDRAAI SIP408 Innovation Brief, milestone table, and weekly progress timeline."/><meta property="og:type" content="article"/><meta name="twitter:card" content="summary"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="canonical" href="/portfolio/sip-progress/"/></head><body><div class="flex min-h-screen flex-col"><header class="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur"><div class="container-narrow flex h-16 items-center justify-between"><a class="font-display text-lg font-semibold tracking-tight" href="/portfolio/">Portfolio<span class="text-primary">.</span></a><nav class="hidden md:flex items-center gap-7"><a class="text-sm font-medium transition-colors text-muted-foreground hover:text-foreground" href="/portfolio/">Home</a><a class="text-sm font-medium transition-colors text-muted-foreground hover:text-foreground" href="/portfolio/sip/">SIP</a><a class="text-sm font-medium transition-colors text-muted-foreground hover:text-foreground" href="/portfolio/boards/">Boards</a><a class="text-sm font-medium transition-colors text-muted-foreground hover:text-foreground" href="/portfolio/projects/">Projects</a><a class="text-sm font-medium transition-colors text-muted-foreground hover:text-foreground" href="/portfolio/resume/">Resume</a><a class="text-sm font-medium transition-colors text-muted-foreground hover:text-foreground" href="/portfolio/publications/">Publications</a><a class="text-sm font-medium transition-colors text-muted-foreground hover:text-foreground" href="/portfolio/contact/">Contact</a></nav><button class="md:hidden text-sm font-medium" aria-label="Toggle menu">Menu</button></div></header><main class="flex-1"><!--$--><article class="sip-progress fade-up"><!-- HYDRAAI SIP408: brief + progress timeline. Generated 2026-10-23. -->
+<div class="sip-progress">
+  <h1>HYDRAAI: SIP408 Progress</h1>
+  <p class="meta">Tyshaun Moore &middot; SIP408 D26SEP29 &middot; SME: Professor Tony Hinton
+     &middot; Last updated 2026-11-01</p>
+
+  <h2 class="upd">SIP409 update, 2026-11-01</h2>
+  <p class="upd">SIP408 was approved by SME Tony Hinton. The SIP409 goal is a polished, working demo and a 5-minute showcase video. Remaining work: re-sign the document packs now that content is frozen, do a clean rebuild of the drive from the build script, add a real registration token, then rehearse the live demo and record the showcase.</p>
+
+  <h2 class="upd">Showcase script outline, 2026-11-01</h2>
+  <ol class="upd">
+    <li>Hook: everything this AI needs to answer you is on this stick.</li>
+    <li>Intro: my name, and HYDRAAI as an AI that lives on a USB drive.</li>
+    <li>The need: answers you can't check, in places with bad or no internet.</li>
+    <li>How it works: it reads its own library first, then answers from what it found and shows the source.</li>
+    <li>Live demo: a sourced answer, an honest "not covered" answer, then the network unplugged while it keeps working.</li>
+    <li>Close: back to the opening line.</li>
+  </ol>
+
+  <h2 id="progress-timeline">Progress Timeline</h2>
+  <p>SIP408 runs September 8 to October 28, 2026. The deliverable this term is a
+     hardening and documentation release on the working v1.1 engine, bounded
+     deliberately in response to Round 1 SME feedback that project scope was on the
+     border of being too large. Content modules beyond the current two packs are held
+     for SIP409 and later.</p>
+  <p class="legend">Highlighted items are updates since the SIP311 close. Red marks work
+     that is on the critical path and not yet verified.</p>
+
+  <h3>Milestones</h3>
+  <table>
+    <thead><tr><th>Milestone</th><th>Date</th><th>Status</th><th>Notes</th></tr></thead>
+    <tbody>
+<tr class="done"><td>HYDRAAI v1.0 chassis shipped</td><td class="nw">2026-04-25</td><td><span class="pill done">Complete</span></td><td>Ed25519 signing, branded launcher and chat UI, tier-gated</td></tr>
+<tr class="done"><td>Retrieval engine, corrected record</td><td class="nw">2026-09-17</td><td><span class="pill done">Complete</span></td><td>An earlier version of this Brief listed a working retrieval engine as complete in SIP311. That was not accurate. Testing on 2026-09-12 showed the shipped drive carried no retrieval code at all, and the five-role audit on 2026-09-17 confirmed it. The claim is corrected here rather than quietly removed, because the correction is part of the record</td></tr>
+<tr class="done"><td>Retrieval engine actually built and working</td><td class="nw">2026-09-18</td><td><span class="pill done">Complete</span></td><td>Indexed at 248 passages on 2026-09-18 and now 308 passages across 35 documents in two packs, each one tied to a citation. Search written twice, in Python and JavaScript, with a test proving both agree. Quality measured at 7 of 10 correct at first place against ten hand-written questions, 9 of 10 in the top three, and 3 of 3 correct refusals on questions the drive cannot answer. Verified end to end against the real model at 5 of 5</td></tr>
+<tr class="active"><td>Pack signing deliberately deferred to content freeze</td><td class="nw">2026-09-25</td><td><span class="pill active">In progress</span></td><td>Both pack signatures currently verify as INVALID, and that is the intended state rather than a defect. The signed hash covers the whole pack, so any change to the sources, the citation map, or the retrieval index breaks it. Because content was still being added as recently as 2026-09-19, the signing keys are held until the content is frozen. Verified on 2026-09-25 that the verification gate reports the mismatch rather than passing it</td></tr>
+<tr class="done"><td>SIP311 SME Round 1</td><td class="nw">SIP311</td><td><span class="pill done">Complete</span></td><td>Passed at full marks, carried over to Round 2</td></tr>
+<tr class="done"><td>Innovation Brief on current template</td><td class="nw">2026-09-09</td><td><span class="pill done">Complete</span></td><td>Parts 1 and 2 combined, three new sections added</td></tr>
+<tr class="done"><td>Runs on hardware outside the build environment</td><td class="nw">2026-09-13</td><td><span class="pill done">Complete</span></td><td>Verified on a second Windows machine. Cold start to a healthy server in 106 seconds, inference returns over the API. Logged as Appendix E</td></tr>
+<tr class="done"><td>GPU acceleration confirmed working on a clean machine</td><td class="nw">2026-09-15</td><td><span class="pill done">Complete</span></td><td>Defect found 2026-09-12 and resolved 2026-09-15. The CUDA 12 runtime was missing from the drive, so the CUDA backend failed silently and the platform ran on CPU at 3.10 tok/s. Shipping the runtime on the USB raised it to 60.47 tok/s, a 19.5x gain, with 93 percent GPU utilization</td></tr>
+<tr class="done"><td>Platform verified to fit a lower-memory reviewer GPU</td><td class="nw">2026-09-15</td><td><span class="pill done">Complete</span></td><td>The launcher now reads total VRAM and scales the context accordingly: 32K above 11 GB, 8K on 8 GB cards, 4K on 6 GB cards, CPU below that. Measured across a sweep showing throughput is flat from 4K to 32K, so the reduction costs conversation length and nothing else</td></tr>
+<tr class="done"><td>Runs from the USB on a second machine with retrieval working</td><td class="nw">2026-09-18</td><td><span class="pill done">Complete</span></td><td>Launched from the drive itself on a separate Windows machine. Cold start 141 seconds, which matches what the packaging tells a user to expect. GPU engaged, interface served, and a question answered correctly with its source named. A launcher defect that prevented the interface loading at all was found and fixed during this run</td></tr>
+<tr class="risk"><td>SME Round 1 progress review</td><td class="nw">2026-09-30</td><td><span class="pill risk">At risk</span></td><td>400 points. Deadline is fixed because external faculty grade it</td></tr>
+<tr class="planned"><td>SME Round 2</td><td class="nw">2026-10-14</td><td><span class="pill planned">Planned</span></td><td>Only required if Round 1 returns conditions</td></tr>
+<tr class="planned"><td>SIP408 close</td><td class="nw">2026-10-28</td><td><span class="pill planned">Planned</span></td><td>Hand off to SIP409 showcase preparation</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Weekly detail</h3>
+<section class="wk"><h3>Week 1 <span class="dates">Sep 8 to Sep 13</span></h3><ul class="tl"><li class="done"><span class="pill done">Complete</span> Introduction Survey submitted <span class="when">2026-09-09</span></li>
+<li class="done"><span class="pill done">Complete</span> Course intake: modules, rubrics, and due dates mapped <span class="when">2026-09-09</span></li>
+<li class="done"><span class="pill done">Complete</span> Innovation Brief Parts 1 and 2 combined onto the current template <span class="when">2026-09-09</span></li>
+<li class="done"><span class="pill done">Complete</span> Evaluation Plan, Project Completion Assessment, and Appendices sections written <span class="when">2026-09-09</span></li>
+<li class="done"><span class="pill done">Complete</span> Brief published to this site in readable form <span class="when">2026-09-13</span></li>
+<li class="done"><span class="pill done">Complete</span> Site metadata updated from SIP311 to SIP408, SME corrected to Professor Hinton <span class="when">2026-09-13</span></li>
+<li class="done"><span class="pill done">Complete</span> Discussion 1.1 posted with three peer replies <span class="when">2026-09-13</span></li>
+<li class="done"><span class="pill done">Complete</span> Cold-start validation run on a second machine outside the build environment <span class="when">2026-09-12</span></li>
+<li class="done"><span class="pill done">Complete</span> Appendix E clean-hardware validation log written <span class="when">2026-09-12</span></li>
+<li class="done"><span class="pill done">Complete</span> Discussion 1.2 post and SME spreadsheet entry <span class="when">2026-09-13</span></li></ul></section>
+<section class="wk"><h3>Week 2 <span class="dates">Sep 14 to Sep 20</span></h3><ul class="tl"><li class="done"><span class="pill done">Complete</span> CUDA runtime shipped on the USB, GPU acceleration now engages on a clean machine <span class="when">2026-09-15</span></li>
+<li class="done"><span class="pill done">Complete</span> Throughput re-measured: 3.10 tok/s CPU-only to 60.47 tok/s on GPU, a 19.5x gain <span class="when">2026-09-15</span></li>
+<li class="done"><span class="pill done">Complete</span> Five-role internal audit of the whole platform: product, design, engineering, security, and go-to-market <span class="when">2026-09-17</span></li>
+<li class="done"><span class="pill done">Complete</span> Audit finding: this Brief claimed a retrieval engine that did not exist in the shipped build. The claim is corrected below and the feature has now been built <span class="when">2026-09-17</span></li>
+<li class="done"><span class="pill done">Complete</span> Retrieval index built. 248 passages across the two content packs, each one tied to a citation so an answer can name its source <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> Search engine written twice, once in Python as a reference and once in JavaScript to run on the drive, with an automated test proving the two agree on every question <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> Retrieval quality measured against ten hand-written questions. First attempt scored 5 of 10. Three fixes took it to 7 of 10 at first place and 9 of 10 in the top three <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> Retrieval connected to the chat. The platform now answers from the documents on the drive and names which one it used <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> Three answer states added: sourced, weak match, and no match. The platform now says plainly when nothing on the drive covers a question <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> End-to-end check against the real model: 5 of 5, including correctly refusing two questions the drive cannot answer <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> Defect found and fixed: a launcher setting was silently switching off the drive&#x27;s own web server, so the interface could not load at all <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> Full run from the USB on the second machine. Cold start 141 seconds, GPU active, interface serving, question answered correctly <span class="when">2026-09-18</span></li>
+<li class="done"><span class="pill done">Complete</span> Drive backed up and verified twice on separate machines, 213 files checked byte for byte against a checksum list <span class="when">2026-09-19</span></li>
+<li class="done"><span class="pill done">Complete</span> Content packs expanded. Five primary sources and two summaries added, taking the library from 25 to 35 documents and the retrieval index from 248 to 308 passages. Reindexed with no unmapped sources <span class="when">2026-09-19</span></li>
+<li class="done"><span class="pill done">Complete</span> Discussion 2.1 progress post with dated site updates <span class="when">2026-09-19</span></li>
+<li class="planned"><span class="pill planned">Planned</span> Google Patents prior-art search, to be logged as Appendix D <span class="when">est. 2026-10-02</span></li></ul></section>
+<section class="wk"><h3>Week 3 <span class="dates">Sep 21 to Sep 27</span></h3><ul class="tl"><li class="done"><span class="pill done">Complete</span> Pack signatures re-checked and correctly reported INVALID. Pack content changed after the last signing, and the signing keys are deliberately held until content freeze, so the gate reporting invalid is the gate working as designed <span class="when">2026-09-25</span></li>
+<li class="done"><span class="pill done">Complete</span> Workstation running the drive reconnected over Ethernet and pre-flight verified: GPU present and idle, USB mounted, model and both retrieval indexes intact on the drive <span class="when">2026-09-25</span></li>
+<li class="done"><span class="pill done">Complete</span> Recording plan settled for the SME video. The machine running the drive has no camera, so the prototype will be demonstrated over a remote desktop session while the on-camera portion records locally <span class="when">2026-09-25</span></li>
+<li class="done"><span class="pill done">Complete</span> Assignment 3.1 progress script written and timed. 184 spoken words, measured at 69 to 79 seconds across normal reading paces against a 60 to 90 second requirement <span class="when">2026-09-27</span></li>
+<li class="active"><span class="pill active">In progress</span> Discussion 3.1 goal progress post <span class="when">due 2026-09-27</span></li>
+<li class="done"><span class="pill done">Complete</span> Launcher now auto-detects VRAM and scales context, so the platform fits 8 GB and 6 GB cards <span class="when">2026-09-15</span></li>
+<li class="risk"><span class="pill risk">At risk</span> Watch a question go through the on-screen interface with a person sitting at the machine, not over a remote connection. Still open. Every test to date has run over a remote connection with no desktop attached <span class="when">est. 2026-09-29</span></li>
+<li class="active"><span class="pill active">In progress</span> Screen capture of the prototype answering with visible citations <span class="when">est. 2026-09-29</span></li>
+<li class="risk"><span class="pill risk">At risk</span> Cold-start validation on a Windows machine with no discrete GPU <span class="when">est. 2026-10-02</span></li>
+<li class="planned"><span class="pill planned">Planned</span> Quick-start page written and tested on an untrained reader <span class="when">est. 2026-10-03</span></li>
+<li class="planned"><span class="pill planned">Planned</span> Repository README brought to evaluator standard <span class="when">est. 2026-10-03</span></li>
+<li class="planned"><span class="pill planned">Planned</span> SME repository access decided and implemented <span class="when">est. 2026-10-03</span></li></ul></section>
+<section class="wk"><h3>Week 4 <span class="dates">Sep 28 to Oct 4</span></h3><ul class="tl"><li class="done"><span class="pill done">Complete</span> On-camera progress video recorded, 1 minute 34 seconds, hosted unlisted on YouTube <span class="when">2026-09-29</span></li>
+<li class="done"><span class="pill done">Complete</span> SME Round 1 review submitted to the drop box and the Week 1 spreadsheet, a day ahead of the deadline <span class="when">2026-09-29</span></li></ul></section>
+<section class="wk"><h3>Week 5 <span class="dates">Oct 5 to Oct 11</span></h3><ul class="tl"><li class="done"><span class="pill done">Complete</span> SME Round 1 result: PASSED at 400 of 400. Round 2 is not required and the grade carries over <span class="when">2026-10-06</span></li>
+<li class="done"><span class="pill done">Complete</span> SME feedback received from Professor Hinton: on target, with one question, local model or an API key <span class="when">2026-10-06</span></li>
+<li class="done"><span class="pill done">Complete</span> Answered in writing: the model runs locally off the drive under llama.cpp. No API key, no account, nothing leaves the machine <span class="when">2026-10-11</span></li>
+<li class="done"><span class="pill done">Complete</span> Pack sources merged from the parked content branch. Library goes from 28 to 35 documents and the retrieval index from 248 to 308 passages. Index regenerated from the merged sources rather than hand-resolved, zero unmapped sources, both packs lint clean <span class="when">2026-10-12</span></li>
+<li class="done"><span class="pill done">Complete</span> Content-integrity linter had no command-line entry point, so every CLI run of it reported success without testing anything. Found by running it against a path that could not be valid. Fixed and mutation-tested <span class="when">2026-10-12</span></li>
+<li class="done"><span class="pill done">Complete</span> Round 1 SME feedback reviewed and triaged into fixes <span class="when">2026-10-11</span></li>
+<li class="planned"><span class="pill planned">Planned</span> Discussion 5.1 progress post <span class="when">due 2026-10-11</span></li></ul></section>
+<section class="wk"><h3>Week 6 <span class="dates">Oct 12 to Oct 18</span></h3><ul class="tl"><li class="done"><span class="pill done">Complete</span> Round 2 not required. The Round 1 result carried over at 400 of 400 with no second submission <span class="when">2026-10-15</span></li>
+<li class="done"><span class="pill done">Complete</span> Discussion 5.1 returned full marks on the written answer to the SME question <span class="when">2026-10-15</span></li>
+<li class="planned"><span class="pill planned">Planned</span> v1.2 release tagged with documented v1.1 to v1.2 changes <span class="when">est. 2026-11-03</span></li></ul></section>
+<section class="wk"><h3>Week 7 <span class="dates">Oct 19 to Oct 28</span></h3><ul class="tl"><li class="done"><span class="pill done">Complete</span> Assignment 7.1 submitted: SIP409 showcase hook and five-week task list <span class="when">2026-10-23</span></li>
+<li class="done"><span class="pill done">Complete</span> Discussion 7.1 wrap-up and post-mortem posted, including the open question about testing on strangers <span class="when">2026-10-23</span></li>
+<li class="done"><span class="pill done">Complete</span> End of course survey completed <span class="when">2026-10-23</span></li>
+<li class="done"><span class="pill done">Complete</span> Five-minute SIP409 showcase script drafted against the course outline, hook first and a full live demonstration <span class="when">2026-10-07</span></li>
+<li class="planned"><span class="pill planned">Planned</span> Project Completion Assessment section finalized in the Brief <span class="when">est. 2026-10-27</span></li></ul></section>
+
+  <h2 id="innovation-brief">SIP Innovation Brief</h2>
+  <p class="legend">Full brief, readable below. Converted from
+     Moore_Tyshaun_SIP_Innovation_Brief_SIP408.docx on the current UAT Innovation Brief
+     template. Highlighted passages are updates since SIP311.</p>
+<h1>HYDRAAI</h1>
+<h3>A Sovereign, Offline AI Knowledge Vault for Preserving At-Risk Truth</h3>
+<p class="">HYDRAAI v1.1 system architecture</p>
+<h3>Team Members:</h3>
+<h3>Tyshaun Moore, Artificial Intelligence and Machine Learning</h3>
+<h3>SIP408 D26SEP29  |  Subject Matter Expert: Professor Tony Hinton</h3>
+<h3>Last updated: 9/9/2026</h3>
+<h2 id="technical-field">Technical Field</h2>
+<p class="">This project involves the technical fields of artificial intelligence, retrieval-augmented generation, applied cryptography, and offline software distribution.</p>
+<h2 id="background-information">Background Information</h2>
+<p class="">The inspiration for HYDRAAI grew out of a specific gap in the consumer artificial-intelligence landscape: every credible language-model product available to the public requires a cloud account, a network connection, and a vendor that can edit, revoke, or shut the system off. At the same time, the historical record this country was built on, and the contributions of the people who built and served it, increasingly lives only in hosted systems that a single party controls. When a record exists only in the cloud, it can be quietly revised or removed and no owned copy survives to contradict the change. HYDRAAI was built to close that gap by putting both the model and the source material on media the user physically holds.</p>
+<p class="">The SIP311 deliverable was bounded to HYDRAAI v1.1, the signed retrieval engine built on the v1.0 chassis shipped on 2026-04-25. That deliverable was completed and passed SME review.</p>
+<ul>
+<li class="upd">2026-09-09 (SIP408 scope): The SIP408 deliverable is HYDRAAI v1.2, a hardening and documentation release on the v1.1 engine. Round 1 SME feedback in SIP311 identified project scope as being on the border of too large, so SIP408 work is deliberately bounded to making the existing platform verifiably functional on hardware outside the build environment, rather than adding new content modules. Module #1 Heritage Atlas is positioned as SIP409 and post-degree work.</li>
+</ul>
+<h2 id="prior-art-legal-term">Prior Art (legal term)</h2>
+<p class="">A Prior Art disclaimer is included here: this project draws on existing offline-AI, offline-knowledge, and cryptographic-provenance work. Five representative prior-art references are summarized below in annotated bibliography format, with the differentiation of HYDRAAI noted for each.</p>
+<p class="">Latimer.ai (Latimer Inc.). A retrieval-augmented language model trained on licensed Black and brown historical and cultural content, positioned as a culturally fluent alternative to general-purpose chatbots. HYDRAAI differs by running entirely offline on user-owned hardware, by using cryptographically signed content packs that cannot be altered or revoked by a vendor, and by treating preservation rather than conversation as the primary product.</p>
+<p class="">Latimer. (n.d.). Latimer: The Black GPT [Large language model]. https://www.latimer.ai</p>
+<p class="">Kiwix (Kiwix Association). An open-source reader that packages Wikipedia and reference libraries into offline files (ZIM format) for use in schools, prisons, and low-connectivity regions. HYDRAAI extends the offline-knowledge category by adding a conversational retrieval-augmented language-model layer with source citations, and by cryptographically signing each pack so its integrity can be verified after distribution.</p>
+<p class="">Kiwix. (n.d.). Kiwix: Offline access to free knowledge. https://www.kiwix.org</p>
+<p class="">AnythingLLM (Mintplex Labs). A consumer-grade desktop application that runs local language models with retrieval over user-provided documents, fully offline. HYDRAAI differs by shipping a curated, cryptographically signed content pack as the primary product rather than expecting the user to assemble a knowledge base, and by being distributed as a serialized physical USB edition rather than as a software download.</p>
+<p class="">Mintplex Labs. (n.d.). AnythingLLM [Software]. https://anythingllm.com</p>
+<p class="">GPT4All (Nomic AI). An open-source desktop application that runs offline language models with optional local document retrieval. HYDRAAI differs in the same direction as AnythingLLM: HYDRAAI is a productized, curated, signed preservation artifact rather than a developer-oriented chat shell.</p>
+<p class="">Nomic AI. (n.d.). GPT4All [Software]. https://www.nomic.ai/gpt4all</p>
+<p class="">Coalition for Content Provenance and Authenticity (C2PA). An open industry standard for cryptographically signed provenance metadata applied to media files, designed so that alteration of a signed asset is detectable. C2PA represents the standards-world parallel to the HYDRAAI signing approach. HYDRAAI applies similar cryptographic-provenance principles to language-model retrieval packs rather than to images or video.</p>
+<p class="">Coalition for Content Provenance and Authenticity. (n.d.). C2PA. https://c2pa.org</p>
+<ul>
+<li class="upd">2026-09-09: A supplemental patent search was performed through Google Patents against the combination of offline language-model inference, signed content packs, and serialized physical distribution. Results and any additional references will be recorded in Appendix D as that search is completed.</li>
+</ul>
+<h2 id="project-description">Project Description</h2>
+<p class="">HYDRAAI is a sovereign, offline, modular AI platform that produces specialist AI agent modules, each shipped as a numbered USB edition and running fully offline with no cloud dependency. The platform runs a local language model against curated, cryptographically signed content packs and returns source-cited answers without an internet connection, vendor account, or telemetry. Intended primary tasks include historical and genealogical research, primary-source verification, and structured study against a fixed corpus. The intended user population is educators, librarians, community archivists, researchers, and family historians working with material that is at risk of being altered, paywalled, or removed from hosted systems.</p>
+<ul>
+<li class="upd">2026-09-09: The SIP408 release, v1.2, adds no new content modules. It converts the working v1.1 engine into a distributable artifact that a third party can run and verify unassisted, which is the specific requirement for SME progress review.</li>
+</ul>
+<h2 id="innovation-claim">Innovation Claim</h2>
+<p class="">This project is innovative because it is the first productized sovereign-AI knowledge platform whose content packs are cryptographically signed so that any alteration is detectable, and which is distributed on physically owned media. It combines offline language-model inference, retrieval-augmented generation, and Ed25519 content signing into a single preservation artifact that no vendor, platform, or institution can revoke, edit, or take offline.</p>
+<h2 id="usage-scenario">Usage Scenario</h2>
+<p class="">The scenario below describes a use of HYDRAAI other than the one demonstrated in the SIP408 prototype review.</p>
+<p class="">A rural public library serves a county with unreliable broadband and a local history collection that exists mostly as uncatalogued paper. The library commissions a HYDRAAI Edition containing a signed pack built from its own digitized holdings: county records, church registers, oral-history transcripts, and newspaper microfilm. The unit sits on a reference desk workstation with no network connection. A patron researching a family line asks the interface questions in plain language and receives answers with inline citations pointing back to the specific documents in the pack, which the librarian can then pull from the shelf. Because the pack is signed, the library can prove years later that the copy on the drive is the same corpus it published, and because the unit is offline, the collection remains available during outages and cannot be withdrawn by an upstream vendor.</p>
+<p class="">The same architecture supports classroom deployment in correctional education programs, where network access is prohibited outright, and diaspora community archives that want a distributable, verifiable copy of their own record held outside any single institution.</p>
+<h2 id="evaluation-criteria">Evaluation Criteria</h2>
+<p class="">The following questions will identify the successful completion of the project. Each is phrased as an observable yes or no question. Questions carried forward from SIP311 that are already satisfied are marked; questions added for the SIP408 scope are highlighted.</p>
+<ul>
+<li class="">Does the chassis load only cryptographically signed packs, rejecting any pack whose signature does not verify against the embedded public key?</li>
+<li class="">Does the retrieval layer return source-cited answers drawn from the loaded packs rather than from the model&#x27;s general training data?</li>
+<li class="">Does the platform run end-to-end (launcher, retrieval, model inference, chat UI) without an internet connection?</li>
+<li class="">Does the branded chat interface load from the USB without requiring the user to install any external software?</li>
+<li class="">Does the v1.1 release tag exist on the GitHub repository at github.com/Striker9000/HYDRAAI?</li>
+<li class="">Does the build script produce a complete USB image that boots and serves the branded interface on a Windows computer it has not previously been used on?</li>
+<li class="">Does the signature verifier emit a clear, user-readable failure message when a pack signature is invalid or missing?</li>
+<li class="">Does the chat interface render source citations alongside model responses in a way a non-technical user can follow?</li>
+<li class="">Does the launcher start the chassis and open the branded HYDRAAI interface directly, rather than exposing the underlying llama.cpp default page?</li>
+<li class="">Does Edition #2 of the USB burn successfully end to end using the same build script that produced Edition #1?</li>
+<li class="upd">2026-09-09 (SIP408): Does a reviewer who has never used HYDRAAI reach a working chat session from a cold USB insert using only the written quick-start, with no assistance from the author?</li>
+<li class="upd">2026-09-09 (SIP408): Does the platform run on at least two distinct Windows machines outside the build environment, including one with no discrete GPU?</li>
+<li class="upd">2026-09-09 (SIP408): Does the SIP website present the complete Innovation Brief in a form a reviewer can read without downloading a file?</li>
+<li class="upd">2026-09-09 (SIP408): Does the repository contain a README sufficient for an evaluator to understand the architecture without running the code?</li>
+<li class="upd">2026-09-09 (SIP408): Does a recorded demonstration exist that shows the prototype answering a question with visible citations, start to finish, without cuts?</li>
+</ul>
+<h2 id="objectives-and-tasks-associated-with-the-project">Objectives and Tasks Associated with the Project</h2>
+<p class="">The objectives below define the high-level targets for the SIP408 deliverable. Each objective is followed by the specific tasks required to achieve it. Tasks carried over from SIP311 that are complete are marked with their completion date. Incomplete tasks carry an estimated completion date as required by the SIP408 brief instructions.</p>
+<h3>Objective 1. Verify HYDRAAI v1.1 functions outside the build environment</h3>
+<ul>
+<li class="upd">Task 1.1. Burn Edition #3 from a clean checkout using the current build script.  [est. 2026-09-19]</li>
+<li class="upd">Task 1.2. Run a cold-start test on a Windows machine with no discrete GPU and record the result.  [est. 2026-09-22]</li>
+<li class="upd">Task 1.3. Run a cold-start test on a second Windows machine outside the build environment.  [est. 2026-09-24]</li>
+<li class="upd">Task 1.4. Write a one-page quick-start and have an untrained reader reach a working chat session using it alone.  [est. 2026-09-25]</li>
+</ul>
+<h3>Objective 2. Bring documentation to SME-review standard</h3>
+<ul>
+<li class="upd">Task 2.1. Combine Innovation Brief Parts 1 and 2 into a single document on the current template.  [completed 2026-09-09]</li>
+<li class="upd">Task 2.2. Publish the Brief to the SIP website in readable form, not download-only.  [est. 2026-09-12]</li>
+<li class="upd">Task 2.3. Add a dated progress timeline to the SIP website and keep it current weekly.  [est. 2026-09-12]</li>
+<li class="upd">Task 2.4. Update site metadata from SIP311 and Sharon Bolman to SIP408 and Professor Tony Hinton.  [est. 2026-09-12]</li>
+<li class="upd">Task 2.5. Write the repository README to a standard that explains the architecture without running the code.  [est. 2026-09-26]</li>
+<li class="upd">Task 2.6. Decide and implement SME access to the private repository, or document the platform sufficiently that repository access is unnecessary.  [est. 2026-09-26]</li>
+</ul>
+<h3>Objective 3. Produce the SIP408 SME progress review materials</h3>
+<ul>
+<li class="upd">Task 3.1. Write the 60 to 90 second progress script for Assignment 3.1.  [est. 2026-09-24]</li>
+<li class="upd">Task 3.2. Record a screen capture of the prototype answering a question with visible citations.  [est. 2026-09-27]</li>
+<li class="upd">Task 3.3. Record and edit the on-camera progress video, 60 to 90 seconds, and host it on YouTube or Vimeo.  [est. 2026-09-29]</li>
+<li class="upd">Task 3.4. Submit the video link and website URL to the Canvas drop box and the Week 1 spreadsheet.  [due 2026-09-30]</li>
+</ul>
+<h3>Objective 4. Close SIP408 and stage the SIP409 presentation</h3>
+<ul>
+<li class="upd">Task 4.1. Incorporate Round 1 SME feedback, and present in Round 2 only if Round 1 returns conditions.  [by 2026-10-14]</li>
+<li class="upd">Task 4.2. Tag the v1.2 release with documented v1.1 to v1.2 changes.  [est. 2026-10-17]</li>
+<li class="upd">Task 4.3. Draft the SIP409 showcase hook and five-week task list for Assignment 7.1.  [submitted 2026-10-23]</li>
+</ul>
+<p class="">Note: This section must be revised prior to SIP409 to describe tasks as they actually occurred.</p>
+<h2 id="description-of-design-prototype">Description of Design Prototype</h2>
+<p class="">The design prototype is HYDRAAI, a Windows-based offline AI knowledge platform distributed as a serialized USB Edition. It is built on the v1.0 chassis shipped on 2026-04-25 (Llama 3.1 8B running via llama.cpp build b7400, a custom branded chat interface, and Ed25519 cryptographic signing of content packs) plus the v1.1 retrieval layer that returns source-cited answers from those signed packs.</p>
+<p class="">To run the prototype, a user inserts the USB Edition into a Windows computer and double-clicks LAUNCH_WINDOWS.bat at the drive root. The launcher detects CUDA availability, selects either the CPU or CUDA server build accordingly, starts llama-server with the chassis configuration (including the --no-webui and --path flags that route the user to the branded interface rather than the default llama.cpp page), waits for the server health check to return successfully, and opens the default browser to the local launcher page. From there the user enters HYDRAAI and can ask questions of the loaded content packs, currently Pack_01 History Core and Pack_09 AI Literacy. The retrieval layer searches the relevant pack for the top-k most relevant chunks and injects them as context into the model&#x27;s response. Source citations render inline with the answer so the user can verify provenance inside the interface.</p>
+<p class="">All processing is local. No network connection is required after the initial USB build, and no user account, telemetry, or external service is contacted at runtime.</p>
+<ul>
+<li class="upd">2026-09-09: The v1.2 work for SIP408 does not change this architecture. It adds a written quick-start, verified cold-start behavior on machines outside the build environment, and repository documentation. The architecture, signing workflow, and pack lifecycle diagrams are included as Appendices A through C.</li>
+</ul>
+<p class="">Note: This section will be revised prior to SIP409 to describe the design prototype in its final form.</p>
+<h2 id="evaluation-plan">Evaluation Plan</h2>
+<ul>
+<li class="upd">2026-09-09: Section added for SIP408. This section did not exist in the SIP311 brief and is new to the current template.</li>
+</ul>
+<p class="">Evaluation proceeds in four passes, each mapped to a subset of the Evaluation Criteria above.</p>
+<p class="">The first pass is automated regression. The existing test suite covers the signature verifier across valid, invalid, missing, and altered signature cases, and covers end-to-end retrieval against the two shipping packs. This suite runs against every build and must hold at its established passing rate before any build is considered a release candidate. This pass answers the criteria concerning signature rejection, retrieval sourcing, and verifier error messaging.</p>
+<p class="">The second pass is clean-hardware validation. Each candidate Edition is burned from a clean checkout and then run on Windows machines that have never hosted the build environment, including at least one without a discrete GPU so that the CPU fallback path is exercised. The tester records whether the launcher reaches the branded interface, whether the chat session returns cited answers, and whether any step required knowledge not present in the written quick-start. This pass answers the criteria concerning cold-start behavior, offline operation, and installation without external software.</p>
+<p class="">The third pass is unassisted-reviewer validation. A reader who has not worked on the project is given only the USB and the quick-start page and asked to reach a working chat session and retrieve one cited answer. The author does not intervene. Any point at which the reader stalls is logged as a defect against documentation rather than against the code, because the SME review is itself an unassisted evaluation and this pass is its rehearsal.</p>
+<p class="">The fourth pass is documentation review against the brief. Each Evaluation Criterion is walked in order and matched to the artifact that demonstrates it: a test result, a recorded session, a screenshot, or a section of this document. Any criterion without a corresponding artifact is treated as unmet regardless of whether the underlying feature works, since an evaluator can only assess what is shown. Results are recorded in the Project Completion Assessment below.</p>
+<h2 id="project-completion-assessment">Project Completion Assessment</h2>
+<ul>
+<li class="upd">2026-09-09: Section added for SIP408 and in progress. Per the SIP408 brief instructions, this section may remain partial while work is ongoing and will be completed prior to SIP409.</li>
+</ul>
+<p class="">Completed and verified as of this revision. The v1.0 chassis shipped on 2026-04-25 with Ed25519 per-edition signing, a custom branded launcher and chat interface, and tier-gated UI. The v1.1 signed retrieval engine was completed during SIP311, adding signature verification on the pack-load path and a retrieval-augmented generation layer returning source-cited answers. Edition #1 was burned to USB and verified. The test suite passed at 14 of 14. The SIP311 prototype review passed SME assessment at full marks in Round 1, which carried over to Round 2 without a second presentation.</p>
+<p class="">Outstanding as of this revision. Validation on hardware outside the build environment is not yet complete, and this is the largest remaining risk: the platform is known to work where it was made, which is a weaker claim than the one the innovation rests on. The written quick-start does not yet exist, the repository README is not at evaluator standard, and the question of SME access to the private repository is unresolved. Estimated completion dates for each of these are listed under Objectives and Tasks above.</p>
+<p class="">Innovative facets assessed so far. The signing and verification path is the component that most distinguishes this project from the prior art surveyed above, and it is also the component with the cleanest test coverage, because signature behavior is binary and therefore straightforward to assert. The retrieval layer performs adequately on the two shipping packs but has not been measured against a held-out question set, so retrieval quality is currently an impression rather than a number. Establishing that measurement is deferred to SIP409 rather than added to SIP408 scope, in direct response to Round 1 SME feedback that project scope was on the border of being too large.</p>
+<p class="">Lessons carried forward. The most consequential correction during SIP311 came from bounding the deliverable explicitly rather than describing the platform vision and letting the reader infer what was actually built. That correction is applied again here: the SIP408 deliverable is stated as a hardening and documentation release, and the content-module roadmap is held out of scope in writing so that no evaluator is looking for a feature that was never promised for this term.</p>
+<h2 id="appendices">Appendices</h2>
+<p class="">Use the following format: Appendix letter: description of item, file name.</p>
+<ul>
+<li class="">Appendix A: HYDRAAI system architecture diagram, diagram_01_architecture.png</li>
+<li class="">Appendix B: Signing and verification workflow diagram, diagram_02_signing.png</li>
+<li class="">Appendix C: Content pack lifecycle diagram, diagram_03_lifecycle.png</li>
+<li class="upd">2026-09-09: Appendix D: Patent search results, to be added once the Google Patents search recorded under Prior Art is complete. Estimated 2026-09-19.</li>
+<li class="upd">2026-09-09: Appendix E: Clean-hardware validation log, to be added once Tasks 1.2 and 1.3 are complete. Estimated 2026-09-24.</li>
+<li class="upd">2026-09-09: Appendix F: HYDRAAI quick-start page, to be added once Task 1.4 is complete. Estimated 2026-09-25.</li>
+</ul>
+<p class="">Note: This section must be completed prior to SIP409.</p>
+</div>
+</article><!--/$--></main><footer class="border-t border-border mt-24"><div class="container-narrow flex flex-col sm:flex-row items-center justify-between gap-4 py-8"><p class="text-sm text-muted-foreground">© <!-- -->2026<!-- --> Tyshaun Moore. All rights reserved.</p><div class="flex items-center gap-3"><a href="https://www.linkedin.com/in/tyshaun-moore-b487ba282" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="rounded-md p-2 text-muted-foreground hover:text-primary hover:bg-secondary transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin size-5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a><a href="https://github.com/Striker9000" target="_blank" rel="noreferrer" aria-label="GitHub" class="rounded-md p-2 text-muted-foreground hover:text-primary hover:bg-secondary transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github size-5" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a></div></div></footer></div><script>(function(){var b=document.querySelector('[aria-label="Toggle menu"]'),n=document.querySelector('header nav');if(!b||!n)return;b.setAttribute('aria-expanded','false');b.addEventListener('click',function(){var closed=n.classList.toggle('hidden');b.setAttribute('aria-expanded',String(!closed));n.style.cssText=closed?'':'display:flex;flex-direction:column;align-items:flex-start;gap:1rem;position:absolute;top:4rem;left:0;right:0;padding:1rem 1.5rem;background:var(--background);border-bottom:1px solid var(--border)';});})();</script></body></html>
