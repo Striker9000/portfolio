@@ -66,8 +66,13 @@ def convert(html: str, images: dict) -> str:
     routes = "|".join(re.escape(r) for r in ROUTES if r)
     html = re.sub(rf'(href)="(/(?:{routes})?)"', route_href, html)
     html = re.sub(r'content="https://storage\.googleapis\.com/[^"]+"', f'content="{SITE_URL}/og.png"', html)
-    html = html.replace(" — ", " | ").replace("—", ", ").replace("–", "-")  # Ty: no em/en dashes
+    # Ty: no em/en dashes. Title-style text gets " | ", sentences get a comma.
+    pipe = lambda m: m.group(0).replace(" — ", " | ")
+    html = re.sub(r"<title>.*?</title>|<h1\b.*?</h1>|(?:og|twitter):title\" content=\"[^\"]*\"", pipe, html, flags=re.S)
+    html = html.replace(" — ", ", ").replace("—", ", ").replace("–", "-")
+    html = html.replace(f'<link rel="canonical" href="{BASE}/', f'<link rel="canonical" href="{SITE_URL}/')
     html = re.sub(r'<form class="mt-12.*?</form>', CONTACT_CARD, html, flags=re.S)
+    html = html.replace("LinkedIn or GitHub, or send a message with the contact form", "LinkedIn or GitHub")
     return html.replace("</body>", MENU_JS + "</body>")
 
 
